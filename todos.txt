@@ -1,0 +1,7 @@
+insert IP-address/todos
+
+add then 
+
+insert  IP-address/todos/index , show, new ....
+
+ based on what TodosController has 
